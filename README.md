@@ -15,7 +15,7 @@ O nome homenageia **Notker Balbulus** (c. 840–912), monge de St. Gall a quem a
 
 ## Downloads
 
-Instaladores em [Releases](https://github.com/AISCGre-BR/notker/releases): Linux `.deb`/`.rpm`, Windows `.exe`, macOS `.dmg` (Apple Silicon e Intel).
+Instaladores em [Releases](https://github.com/AISCGre-BR/notker-old/releases): Linux `.deb`/`.rpm`, Windows `.exe`, macOS `.dmg` (Apple Silicon e Intel).
 
 ## Aviso (beta, "como está")
 
